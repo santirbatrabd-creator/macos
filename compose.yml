@@ -5,9 +5,11 @@ services:
     environment:
       VERSION: "11"
       AUDIO: "Y"
+      GPU: "Y"
     devices:
       - /dev/kvm
       - /dev/net/tun
+      - /dev/dri
     cap_add:
       - NET_ADMIN
     ports:
